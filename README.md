@@ -1,3 +1,5 @@
+> ⚠️ Superseded by [gridpulse](https://github.com/LakshayMani0406/gridpulse) — early prototype, kept for history.
+
 # ⚡ US AI Datacenter Energy Reference Model
 
 > A reproducible, open-source reference model for US AI datacenter energy consumption and CO₂ emissions. Bayesian fusion of EIA + eGRID data, four forecast models to 2030, and a living scoreboard that grades every major published institutional forecast against measured actuals.
